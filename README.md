@@ -16,4 +16,4 @@ Computer Science student at the **Hebrew University of Jerusalem** (B.Sc., expec
 | [science_course_for_middle_school](https://github.com/shakednagar1/science_course_for_middle_school) | Built for a family member who had to catch up on two years of middle-school science with no existing course: 38 lessons, 200+ question bank, gated level tests, progress saved in the browser (Hebrew) | HTML, CSS, JavaScript |
 
 ### 📫 Reach me
-[LinkedIn](https://linkedin.com/in/shakednagar)
+[LinkedIn](https://linkedin.com/in/shakednagar) · 10shaked.nagar@gmail.com
