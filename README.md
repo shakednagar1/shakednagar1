@@ -5,7 +5,7 @@ Computer Science student at the **Hebrew University of Jerusalem** (B.Sc., expec
 - 🧮 Strong math and algorithms background: Discrete Math 99, perfect 150/150 quantitative score on the psychometric exam
 - 👨‍🏫 Founded and taught a national Discrete Math study group for 200+ students
 - 🤖 Exploring AI agents, machine learning (IML at HUJI) and deep learning (Andrew Ng's Neural Networks and Deep Learning)
-- 💪 Solving 10 LeetCode problems a week from the NeetCode 150
+- 💪 Solving 10 LeetCode problems a week from the NeetCode 150. My solutions: [leetcode-solutions](https://github.com/shakednagar1/leetcode-solutions)
 
 ### 🛠️ Tech
 `Java` · `Python` · `C` · `C++` · `C#` · `JavaScript` · `SQL` · `HTML/CSS` · `Git` · `Claude Code`
